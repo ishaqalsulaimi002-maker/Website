@@ -1,0 +1,373 @@
+<!doctype html><html lang="ar" dir="rtl" data-theme="light" data-viewer-font="system" style="color-scheme: light;"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>وكلاء | Agentia — تصميم وتطوير المواقع والمتاجر</title>
+<meta name="claude:search" content="موقع شركة وكلاء Agentia لتصميم وتطوير المواقع والمتاجر الإلكترونية. يعرّف بالشركة وخدماتها ويضم متجراً للباقات وسلة طلبات تُرسل التأكيد عبر واتساب، مع لوحة تحكم للمشرفين. تصميم عربي أخضر وذهبي بخطوط نظيفة.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Space+Grotesk:wght@600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;family=Reem+Kufi:wght@500;700&amp;family=Cormorant+Garamond:wght@600;700&amp;display=swap">
+<style>
+:root{--bg:#F2F5F2;--fg:#0A2627;--card:#FFFFFF;--mut:#45605E;--line:#D5DFDA;--p:#0F3D3E;--a:#D4AF5F;--on:#FFFFFF;--hero:#06211F;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#061A1B;--fg:#F1EEE6;--card:#0B2829;--mut:#A9BDB9;--line:#1C4143;--p:#D4AF5F;--on:#06211F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#061A1B;--fg:#F1EEE6;--card:#0B2829;--mut:#A9BDB9;--line:#1C4143;--p:#D4AF5F;--on:#06211F;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Cairo',sans-serif;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+body[data-view=store] .home,body[data-view=works] .home{display:none}
+body:not([data-view=store]) .store{display:none}
+body:not([data-view=works]) .works{display:none}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:10px;height:68px;position:relative}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;color:var(--p)}
+.logo small{font-family:'Cairo';font-weight:700;font-size:16px;color:var(--fg)}
+nav{position:absolute;top:calc(100% + 8px);inset-inline-end:20px;width:min(260px,calc(100vw - 40px));display:none;flex-direction:column;gap:2px;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.16);z-index:25}
+nav.open{display:flex}
+nav a{padding:12px 14px;border-radius:8px;font-weight:600;font-size:16px;color:var(--fg)}
+nav a:hover{background:var(--bg)}
+.btn.menub{min-width:44px;padding:0 12px;flex-direction:column;gap:4px}
+.menub i{display:block;width:20px;height:2px;background:currentColor;border-radius:2px}
+#langBtn{margin-inline-start:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:10px;border:0;background:var(--p);color:var(--on);font:700 15px 'Cairo';cursor:pointer}
+.btn.gold{background:var(--a);color:#10292A}.btn.ghost{background:transparent;color:var(--fg);border:1.5px solid var(--line)}
+.cartb{position:relative;min-height:44px;min-width:44px;padding:0 14px}
+.cartb span{background:var(--a);color:#10292A;border-radius:99px;padding:0 8px;font-size:13px}
+.hero{background:var(--hero);color:#F7F5EF;padding:84px 0 92px}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.25;margin:0 0 16px;max-width:15em}
+.hero p{font-size:19px;max-width:34em;color:#C9D8D6;margin:0 0 30px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}.hero .btn.ghost{color:#F7F5EF;border-color:#3b6566}
+section{padding:72px 0}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 10px;color:var(--fg)}
+.lead{color:var(--mut);max-width:40em;margin:0 0 34px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{margin:0 0 6px;font-size:20px}.m{color:var(--mut);margin:0}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--p);color:var(--on);display:grid;place-items:center;font:700 20px 'Space Grotesk';margin-bottom:14px}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.plan{display:flex;flex-direction:column;gap:12px;position:relative}
+.plan.pop{border:2px solid var(--p)}
+.tag{position:absolute;top:-13px;inset-inline-start:20px;background:var(--a);color:#10292A;font-weight:700;font-size:13px;padding:1px 12px;border-radius:99px}
+.price{font-size:15px;color:var(--mut)}.price b{font-size:40px;color:var(--fg);font-weight:700}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;flex:1}
+li{padding-inline-start:26px;position:relative;font-size:15px}
+li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--p);font-weight:700}
+.sh{padding:56px 0 8px}.sh h1{margin:0 0 8px;font-size:clamp(30px,5vw,44px)}
+.sub{margin:44px 0 20px;font-size:24px}
+form,.cform{display:grid;gap:12px;max-width:520px}
+input,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--fg);width:100%}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.panel{position:fixed;inset:0;z-index:40;background:rgba(5,15,15,.55);display:none}.panel.open{display:block}
+.sheet{position:absolute;inset-block:0;inset-inline-start:0;width:min(440px,100%);background:var(--bg);padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px;overflow:auto}
+.sheet h3{margin:0;font-size:22px;display:flex;justify-content:space-between;align-items:center}
+.x{background:none;border:0;color:var(--fg);font-size:28px;cursor:pointer;min-width:44px;min-height:44px}
+.line{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.line .btn{min-height:36px;padding:0 12px;font-size:13px}
+.tot{display:flex;justify-content:space-between;font-size:20px;font-weight:700}
+.arow{display:grid;grid-template-columns:1fr 90px 28px;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.arow input[type=checkbox]{width:22px;height:22px}
+.promo{background:var(--a);color:#10292A;text-align:center;font-weight:700;padding:8px 16px;font-size:15px}
+.pimg{display:block;width:calc(100% + 48px);margin:-24px -24px 4px;aspect-ratio:16/9;object-fit:cover;border-radius:16px 16px 0 0}
+.old{text-decoration:line-through;color:var(--mut);font-size:16px}
+.off{background:var(--a);color:#10292A;font-weight:700;font-size:13px;padding:1px 10px;border-radius:99px;margin-inline-start:6px}
+.plan.na{opacity:.75}.tag.nb{background:var(--mut);color:var(--bg)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.sheet.wide{width:min(780px,100%)}
+.gd{display:grid;gap:4px;font-size:14px;font-weight:700;padding:12px 14px;border:1px dashed var(--a);border-radius:12px;margin-bottom:12px}
+.ad{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:10px}
+.ad summary{padding:12px 14px;cursor:pointer;font-weight:700;min-height:44px}
+.af{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px 14px}
+.af label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.af .full{grid-column:1/-1}
+.af select{font:inherit;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg)}
+.af .ck{display:flex;align-items:center;gap:8px;color:var(--fg)}.af .ck input{width:20px;height:20px}
+.af .pv{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.ir{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media (max-width:560px){.af{grid-template-columns:1fr}}
+img,svg{max-width:100%}
+@media (max-width:520px){.logo .nm,.logo small{display:none}header .btn{padding:0 14px}header .wrap{gap:6px}.wrap{padding:0 16px}nav{inset-inline-end:16px;width:calc(100vw - 32px)}.hero{padding:56px 0 64px}section{padding:48px 0}.sh{padding-top:36px}.price b{font-size:34px}}
+@media (min-width:900px){nav{position:static;display:flex;flex-direction:row;width:auto;padding:0;background:none;border:0;box-shadow:none;gap:4px;margin-inline-start:auto}nav a{padding:8px 12px;font-size:15px;white-space:nowrap;color:var(--mut)}nav a:hover{color:var(--fg);background:var(--card)}.btn.menub{display:none}#langBtn{margin-inline-start:0}}
+@media (min-width:1600px){.wrap{max-width:1360px}}
+@media (min-width:2200px){html{zoom:1.3}}
+</style>
+<style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}.cf{display:grid;gap:4px;font-size:14px;font-weight:600}
+.anavw{position:relative;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.anav{position:absolute;top:calc(100% + 4px);inset-inline-start:0;width:220px;display:none;flex-direction:column;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 12px 32px rgba(0,0,0,.18);z-index:5}
+.anav.open{display:flex}
+.anav button{background:none;border:0;color:var(--fg);font:600 16px 'Cairo';padding:12px 14px;border-radius:8px;text-align:start;cursor:pointer;min-height:44px}
+.anav button.on{background:var(--p);color:var(--on)}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.seg button{font:600 14px 'Cairo';padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:none;color:var(--fg);cursor:pointer;min-height:40px}
+.seg button.on{background:var(--p);color:var(--on);border-color:var(--p)}
+.oc{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:14px;margin-bottom:10px;display:grid;gap:6px;font-size:14px}
+.oc ul{gap:4px}.oc li{font-size:14px}
+.oc .pr{display:flex;gap:16px;flex-wrap:wrap;font-weight:700}
+.oc .ac{display:flex;gap:8px;flex-wrap:wrap}.oc .btn{min-height:40px;padding:0 14px;font-size:14px}
+@media (min-width:900px){.sheet.wide{width:min(980px,100%)}#acur{display:none}.anav{position:static;display:flex;flex-direction:row;width:auto;border:0;box-shadow:none;background:none;padding:0;gap:4px}.anav button{padding:8px 18px}}
+</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}body{font-family:'IBM Plex Sans Arabic','Cairo',sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond','Reem Kufi',serif;font-weight:700;letter-spacing:0}
+header{background:var(--hero);border-bottom:1px solid #1C4143;--p:#D4AF5F;--on:#06211F}
+body::before{background:var(--hero)}
+header .logo{color:#E6C879}header .logo small{color:#F1EEE6}
+header .btn.ghost{color:#F1EEE6;border-color:#2F5C5D}
+header .cartb span{background:#06211F;color:#E6C879}
+@media (min-width:900px){header nav a{color:#CFE0DC}header nav a:hover{background:rgba(255,255,255,.07);color:#fff}}
+.hero{position:relative;overflow:hidden;min-height:min(86vh,760px);display:flex;align-items:center;padding:96px 0;background:var(--hero);color:#F1EEE6}
+.hero::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:#D4AF5F;opacity:.5}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(42px,7.5vw,88px);line-height:1.25;max-width:12em;margin-bottom:22px}
+.hero p{font-size:clamp(17px,2vw,21px);color:#B9CCC8;max-width:32em;margin:0 0 36px}
+.hm{position:absolute;inset-block:8%;inset-inline-end:-3%;height:84%;width:auto;fill:none;stroke:#D4AF5F;stroke-width:.6;opacity:.32;pointer-events:none}
+section{padding:104px 0}
+h2{font-size:clamp(32px,4.5vw,50px)}
+.lead{font-size:18px}
+.ico{width:10px;height:10px;border-radius:0;transform:rotate(45deg);background:var(--a);font-size:0;margin:6px 0 22px}
+.card{border-radius:6px}
+.card h3{font-size:26px}
+.plan.pop{border-color:var(--a);box-shadow:0 0 0 1px var(--a)}
+.price b{font-family:'Cormorant Garamond',serif;font-size:54px;line-height:1.1}
+.tag{border-radius:4px}
+.pimg,.pvid{display:block;width:calc(100% + 48px);margin:-24px -24px 4px;aspect-ratio:16/9;object-fit:cover;border-radius:6px 6px 0 0;background:#06211F}
+footer{background:var(--hero);color:#A9BDB9;border-top:0;padding:44px 0;--p:#D4AF5F;--on:#06211F}
+footer .logo{color:#E6C879}
+@media (max-width:520px){section{padding:56px 0}.hero{padding:64px 0;min-height:0}.hm{opacity:.18}}
+</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style><style>artifact-sync,artifact-local{display:contents}</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk" viewBox="0 0 120 120"><rect width="120" height="120" rx="28" fill="var(--p)"></rect><path d="M34 94 L60 42 L86 94M46 76 H74" fill="none" stroke="var(--on)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="60" cy="22" r="8" fill="#F2A33A"></circle></symbol></svg>
+<header><div class="wrap">
+<a class="logo" href="#home" aria-label="Agentia"><svg width="40" height="40" aria-hidden="true"><use href="#mk"></use></svg><span class="nm">Agentia</span> <small>وكلاء</small></a>
+<nav class=""><a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#works">أعمالنا</a><a href="#store">المتجر</a><a href="#contact">تواصل معنا</a></nav>
+<button class="btn ghost" id="langBtn" aria-label="Language">EN</button>
+<button class="btn ghost" id="adminBtn" hidden="">لوحة التحكم</button>
+<button class="btn cartb" id="cartBtn" aria-label="السلة">السلة <span class="dyn" id="cnt"></span></button>
+<button class="btn ghost menub" id="menuBtn" aria-label="القائمة" aria-expanded="false"><i></i><i></i><i></i></button>
+</div></header>
+<div class="promo dyn" id="promo" hidden=""></div>
+
+<main class="home">
+<div class="hero" id="home"><svg class="hm" viewBox="0 0 120 130" aria-hidden="true"><path d="M8 124 L60 20 L112 124 M30 90 H90"></path><circle cx="60" cy="7" r="5"></circle></svg><div class="wrap">
+<h1>نبني حضورك الرقمي بإتقان واحترافية</h1>
+<p>مواقع ومتاجر إلكترونية سريعة وأنيقة، مصممة لتجذب عملاءك وتنمّي أعمالك من اليوم الأول.</p>
+<div class="row"><a class="btn gold" href="#store">تصفح الباقات</a><a class="btn ghost" href="#contact">تواصل معنا</a></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>من نحن</h2>
+<p class="lead">وكلاء | Agentia شركة متخصصة في تصميم وتطوير المواقع والمتاجر الإلكترونية في عُمان والخليج. نؤمن أن الموقع الناجح يجمع بين التصميم الأنيق والسرعة وتجربة المستخدم، فنهتم بكل تفصيلة من الفكرة حتى الإطلاق وما بعده.</p>
+<div class="grid">
+<div class="card"><div class="ico">1</div><h3>جودة بلا تنازل</h3><p class="m">كل مشروع يُراجَع قبل التسليم ليخرج بمستوى يليق بعلامتك.</p></div>
+<div class="card"><div class="ico">2</div><h3>سرعة في التنفيذ</h3><p class="m">نسلّمك في مواعيد قصيرة وواضحة دون أن نخسر الدقة.</p></div>
+<div class="card"><div class="ico">3</div><h3>أسعار عادلة</h3><p class="m">باقات واضحة وتنافسية بلا رسوم مخفية.</p></div>
+<div class="card"><div class="ico">4</div><h3>دعم مستمر</h3><p class="m">نبقى معك بعد الإطلاق للتعديل والتطوير.</p></div>
+</div></div></section>
+
+<section id="services" class="alt"><div class="wrap">
+<h2>خدماتنا</h2>
+<p class="lead">كل ما تحتاجه لتبدأ وتنمو على الإنترنت في مكان واحد.</p>
+<div class="grid">
+<div class="card"><div class="ico">W</div><h3>مواقع الشركات</h3><p class="m">مواقع تعريفية عصرية تعكس هوية شركتك وتبني الثقة.</p></div>
+<div class="card"><div class="ico">S</div><h3>المتاجر الإلكترونية</h3><p class="m">متاجر متكاملة بسلة ودفع وإدارة منتجات وطلبات.</p></div>
+<div class="card"><div class="ico">@</div><h3>تحسين محركات البحث</h3><p class="m">نجهّز موقعك ليظهر في نتائج البحث ويصله العملاء.</p></div>
+<div class="card"><div class="ico">+</div><h3>صيانة وتطوير</h3><p class="m">تحديثات ودعم فني وإضافة ميزات جديدة متى احتجت.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2>تواصل معنا</h2>
+<p class="lead">أخبرنا عن مشروعك وسنرد عليك عبر واتساب في أسرع وقت.</p>
+<div class="cform">
+<input id="cn" placeholder="الاسم" aria-label="الاسم" autocomplete="name">
+<textarea id="cm" rows="4" placeholder="اكتب رسالتك" aria-label="رسالتك"></textarea>
+<a class="btn" id="cs" target="_blank" rel="noopener" href="https://wa.me/96877283380?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%0A%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85.">إرسال عبر واتساب</a>
+<a class="btn ghost" dir="ltr" target="_blank" rel="noopener" href="https://wa.me/96877283380">+968 7728 3380</a>
+</div></div></section>
+</main>
+
+<main class="works"><div class="wrap">
+<div class="sh"><h1>أعمالنا</h1><p class="lead">نماذج من أسلوبنا في التصميم والتنفيذ.</p></div>
+<div class="grid dyn" id="g-works" style="margin-bottom:72px"></div>
+</div></main>
+
+<main class="store">
+<div class="wrap">
+<div class="sh"><h1>متجر الخدمات</h1><p class="lead">اختر الباقة المناسبة، أضفها إلى السلة، ثم أكّد الطلب وسيصلك الرد عبر واتساب. الدومين والاستضافة تُحسب بشكل منفصل.</p></div>
+<h2 class="sub" id="ecom">المتاجر الإلكترونية</h2>
+<div class="grid dyn" id="g-ecom"></div>
+<h2 class="sub" id="web">المواقع العامة</h2>
+<div class="grid dyn" id="g-web" style="margin-bottom:72px"></div>
+</div>
+</main>
+
+<footer><div class="wrap"><a class="logo" href="#home"><svg width="32" height="32" aria-hidden="true"><use href="#mk"></use></svg>Agentia</a><span>© 2026 وكلاء | Agentia. جميع الحقوق محفوظة.</span></div></footer>
+
+<div class="panel" id="cartP"><div class="sheet" role="dialog" aria-label="السلة">
+<h3>سلة الطلبات <button class="x" data-close="" aria-label="إغلاق">×</button></h3>
+<div class="dyn" id="cartList"></div>
+<div class="tot"><span>الإجمالي</span><span class="dyn" id="tot"></span></div>
+<label class="cf">الاسم<input id="on" autocomplete="name"></label>
+<label class="cf">البريد الإلكتروني<input id="oe" type="email" dir="ltr" autocomplete="email"></label>
+<p class="m dyn" id="hint" style="font-size:13px;margin:0"></p>
+<p class="m" style="font-size:13px;margin:0">نستخدم بياناتك لمعالجة طلبك فقط.</p>
+<a class="btn gold" id="send" target="_blank" rel="noopener" href="#" style="pointer-events: none; opacity: 0.5;">تأكيد الطلب عبر واتساب</a>
+</div></div>
+
+<div class="panel" id="adminP"><div class="sheet wide" role="dialog" aria-label="لوحة التحكم">
+<h3>لوحة التحكم <button class="x" data-close="" aria-label="إغلاق">×</button></h3>
+<div class="anavw"><button class="btn ghost menub" id="amB" aria-label="القائمة" aria-expanded="true"><i></i><i></i><i></i></button><b id="acur">المنتجات</b>
+<div class="anav" id="anav"><button data-tab="products" class="on">المنتجات</button><button data-tab="works" class="">الأعمال</button><button data-tab="discounts" class="">التخفيضات</button><button data-tab="general" class="">عام</button><button data-tab="logs" class="">اللوقات</button></div></div>
+<div class="dyn" id="adminList"></div>
+<div id="aact"><button class="btn" id="saveBtn">حفظ ونشر التعديلات</button></div>
+<p class="m dyn" id="amsg" role="status"></p>
+</div></div>
+
+<script type="application/json" id="state">{"items":[{"id":"e1","cat":"ecom","name":"متجر الانطلاقة","price":45,"desc":"للبدء بالبيع أونلاين بأقل تكلفة.","feats":["تصميم متجاوب مع الجوال","حتى 50 منتجاً","سلة وإتمام الطلب عبر واتساب","تهيئة أساسية لمحركات البحث","دعم فني 30 يوماً"],"en":{"name":"Launch Store","desc":"Start selling online at the lowest cost.","feats":["Mobile-friendly responsive design","Up to 50 products","Cart and checkout via WhatsApp","Basic SEO setup","30 days of support"]},"st":"on","disc":0,"img":""},{"id":"e2","cat":"ecom","pop":false,"name":"المتجر الاحترافي","price":80,"desc":"الأنسب للمتاجر التي تنمو بسرعة.","feats":["حتى 500 منتج بتصنيفات وفلاتر","ربط بوابة دفع إلكتروني","لوحة تحكم للمنتجات والطلبات","أكواد خصم وعروض","تحسين السرعة وSEO متقدم","ربط Google Analytics","دعم فني 60 يوماً"],"en":{"name":"Professional Store","desc":"Best for stores that are growing fast.","feats":["Up to 500 products with categories and filters","Online payment gateway integration","Dashboard for products and orders","Discount codes and offers","Speed optimization and advanced SEO","Google Analytics integration","60 days of support"]},"st":"on","disc":0,"img":""},{"id":"e3","cat":"ecom","name":"المتجر المتكامل","price":120,"desc":"حل شامل للعلامات الطموحة.","feats":["منتجات غير محدودة","واجهة بلغتين عربي وإنجليزي","ربط شركات الشحن","برنامج ولاء وكوبونات","تقارير مبيعات تفصيلية","تصميم مخصص بالكامل","دعم فني 90 يوماً"],"en":{"name":"Complete Store","desc":"A full solution for ambitious brands.","feats":["Unlimited products","Arabic and English interface","Shipping company integration","Loyalty program and coupons","Detailed sales reports","Fully custom design","90 days of support"]},"st":"on","disc":0,"img":"","pop":true},{"id":"w1","cat":"web","name":"موقع تعريفي","price":30,"desc":"صفحة احترافية تعرّف بك وبخدماتك.","feats":["صفحة واحدة بتصميم عصري","متجاوب مع جميع الأجهزة","زر واتساب ونموذج تواصل","تهيئة أساسية لمحركات البحث","دعم فني 30 يوماً"],"en":{"name":"Landing Website","desc":"A professional page that introduces you and your services.","feats":["Single page, modern design","Responsive on all devices","WhatsApp button and contact form","Basic SEO setup","30 days of support"]},"st":"on","disc":0,"img":""},{"id":"w2","cat":"web","pop":true,"name":"موقع الأعمال","price":70,"desc":"موقع متكامل لشركتك أو مشروعك.","feats":["حتى 7 صفحات","معرض أعمال أو مدونة","خريطة موقعك ونموذج تواصل","تحسين السرعة وSEO","ربط حسابات التواصل الاجتماعي","دعم فني 30 يوماً"],"en":{"name":"Business Website","desc":"A complete website for your company or project.","feats":["Up to 7 pages","Portfolio or blog","Map and contact form","Speed optimization and SEO","Social media links","30 days of support"]},"st":"on","disc":0,"img":""},{"id":"w3","cat":"web","name":"موقع مميز","price":100,"desc":"حضور رقمي كامل بتصميم مخصص.","feats":["حتى 15 صفحة بتصميم مخصص","لغتان عربي وإنجليزي","لوحة تحكم لإدارة المحتوى","نماذج متقدمة وحجز مواعيد","تحليلات الزيارات","دعم فني 60 يوماً"],"en":{"name":"Premium Website","desc":"A full digital presence with custom design.","feats":["Up to 15 custom-designed pages","Arabic and English languages","Content management dashboard","Advanced forms and appointment booking","Visitor analytics","60 days of support"]},"st":"on","disc":0,"img":""}],"gd":0,"open":true,"pa":"","pe":"","works":[]}</script>
+<script>
+const $=s=>document.querySelector(s),WA='96877283380';
+const S=JSON.parse($('#state').textContent),cart=new Set();
+S.items.forEach(i=>{if(!i.st)i.st=i.on===false?'hide':'on';i.disc=i.disc||0;i.img=i.img||''});S.gd=S.gd||0;if(!S.works)S.works=[{id:'wk_demo',st:'on',name:'قهوة سَمَر',tag:'نموذج تجريبي',desc:'موقع تعريفي لمقهى مختص: لوح قائمة بالأسعار وساعات العمل ونموذج تواصل عبر واتساب.',img:'',url:'',en:{name:'Samar Coffee',tag:'Demo project',desc:'A café website with a priced menu board, opening hours, and a WhatsApp contact form.'}}];
+let L='ar';
+const D={"الرئيسية":"Home","من نحن":"About Us","خدماتنا":"Our Services","المتجر":"Store","تواصل معنا":"Contact Us","لوحة التحكم":"Admin Panel","السلة":"Cart",
+"نبني حضورك الرقمي بإتقان واحترافية":"We build your digital presence with craft and professionalism",
+"مواقع ومتاجر إلكترونية سريعة وأنيقة، مصممة لتجذب عملاءك وتنمّي أعمالك من اليوم الأول.":"Fast, elegant websites and online stores, designed to attract customers and grow your business from day one.",
+"تصفح الباقات":"Browse Plans",
+"وكلاء | Agentia شركة متخصصة في تصميم وتطوير المواقع والمتاجر الإلكترونية في عُمان والخليج. نؤمن أن الموقع الناجح يجمع بين التصميم الأنيق والسرعة وتجربة المستخدم، فنهتم بكل تفصيلة من الفكرة حتى الإطلاق وما بعده.":"Agentia is a company specialized in designing and developing websites and online stores in Oman and the Gulf. We believe a successful website combines elegant design, speed, and a great user experience, so we care about every detail from idea to launch and beyond.",
+"جودة بلا تنازل":"Quality, No Compromise","كل مشروع يُراجَع قبل التسليم ليخرج بمستوى يليق بعلامتك.":"Every project is reviewed before delivery to match your brand's standard.",
+"سرعة في التنفيذ":"Fast Delivery","نسلّمك في مواعيد قصيرة وواضحة دون أن نخسر الدقة.":"We deliver on short, clear timelines without losing precision.",
+"أسعار عادلة":"Fair Prices","باقات واضحة وتنافسية بلا رسوم مخفية.":"Clear, competitive packages with no hidden fees.",
+"دعم مستمر":"Ongoing Support","نبقى معك بعد الإطلاق للتعديل والتطوير.":"We stay with you after launch for updates and growth.",
+"كل ما تحتاجه لتبدأ وتنمو على الإنترنت في مكان واحد.":"Everything you need to start and grow online, in one place.",
+"مواقع الشركات":"Company Websites","مواقع تعريفية عصرية تعكس هوية شركتك وتبني الثقة.":"Modern websites that reflect your brand identity and build trust.",
+"المتاجر الإلكترونية":"Online Stores","متاجر متكاملة بسلة ودفع وإدارة منتجات وطلبات.":"Complete stores with cart, payments, and product and order management.",
+"تحسين محركات البحث":"Search Engine Optimization","نجهّز موقعك ليظهر في نتائج البحث ويصله العملاء.":"We prepare your site to rank in search results and reach customers.",
+"صيانة وتطوير":"Maintenance & Development","تحديثات ودعم فني وإضافة ميزات جديدة متى احتجت.":"Updates, technical support, and new features whenever you need them.",
+"أخبرنا عن مشروعك وسنرد عليك عبر واتساب في أسرع وقت.":"Tell us about your project and we'll reply on WhatsApp as soon as possible.","إرسال عبر واتساب":"Send via WhatsApp",
+"متجر الخدمات":"Services Store","اختر الباقة المناسبة، أضفها إلى السلة، ثم أكّد الطلب وسيصلك الرد عبر واتساب. الدومين والاستضافة تُحسب بشكل منفصل.":"Pick the right plan, add it to the cart, then confirm your order and we'll reply on WhatsApp. Domain and hosting are billed separately.",
+"المواقع العامة":"General Websites","© 2026 وكلاء | Agentia. جميع الحقوق محفوظة.":"© 2026 Agentia. All rights reserved.",
+"سلة الطلبات":"Your Order","الإجمالي":"Total","تأكيد الطلب عبر واتساب":"Confirm Order on WhatsApp",
+"عدّل الأسعار وفعّل أو أخفِ الباقات ثم احفظ.":"Edit prices, show or hide plans, then save.","حفظ ونشر التعديلات":"Save & Publish Changes",
+"الاسم":"Name","اكتب رسالتك":"Write your message","رسالتك":"Your message","إغلاق":"Close","القائمة":"Menu","أعمالنا":"Our Work","نماذج من أسلوبنا في التصميم والتنفيذ.":"Samples of our design and build style.","البريد الإلكتروني":"Email","نستخدم بياناتك لمعالجة طلبك فقط.":"We use your details only to process your order."};
+const AR_TITLE='وكلاء | Agentia — تصميم وتطوير المواقع والمتاجر',EN_TITLE='Agentia — Website & Online Store Development';
+const t=(a,e)=>L==='en'?e:a,fmt=n=>Number(n).toLocaleString('en',{maximumFractionDigits:2});
+const tx=i=>{const e=L==='en'&&i.en||{};return{name:e.name||i.name,desc:e.desc||i.desc,feats:e.feats&&e.feats.length?e.feats:i.feats}},nm=i=>tx(i).name,dc=i=>i.disc>0?i.disc:(S.gd||0),pr=i=>Math.round(i.price*(100-dc(i)))/100,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa=x=>'https://wa.me/'+WA+'?text='+encodeURIComponent(x),CUR=()=>t('ر.ع','OMR');
+const tn=[];{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const p=n.parentElement;if(p.closest('script,style,.dyn,svg')||!n.nodeValue.trim())continue;tn.push([n,n.nodeValue])}}
+const at=[...document.querySelectorAll('[placeholder],[aria-label]')].map(e=>[e,e.getAttribute('placeholder'),e.getAttribute('aria-label')]);
+function setLang(l){L=l;const h=document.documentElement;h.lang=l;h.dir=l==='en'?'ltr':'rtl';
+for(const[n,o]of tn){const k=o.trim();n.nodeValue=l==='en'&&D[k]?o.replace(k,D[k]):o}
+for(const[e,p,a]of at){if(p!==null)e.setAttribute('placeholder',l==='en'&&D[p]||p);if(a!==null)e.setAttribute('aria-label',l==='en'&&D[a]||a)}
+document.title=l==='en'?EN_TITLE:AR_TITLE;$('#langBtn').textContent=l==='en'?'عربي':'EN';
+try{localStorage.setItem('agentia-lang',l)}catch(e){}store();drawCart();contact()}
+function store(){for(const c of['ecom','web'])$('#g-'+c).innerHTML=S.items.filter(i=>i.cat===c&&i.st!=='hide').map(i=>{const x=tx(i),k=cart.has(i.id),na=i.st==='off',d=dc(i),im=i.img&&i.img.startsWith('/_blob/');return`<article class="card plan${i.pop&&!na?' pop':''}${na?' na':''}">${na?'<span class="tag nb">'+t('غير متوفرة حالياً','Currently unavailable')+'</span>':i.pop?'<span class="tag">'+t('الأكثر طلباً','Most popular')+'</span>':''}${im?'<img class="pimg" loading="lazy" alt="'+esc(x.name)+'" src="'+esc(i.img)+'">':''}<h3>${esc(x.name)}</h3><p class="m">${esc(x.desc)}</p><div class="price">${d>0?'<span class="old">'+fmt(i.price)+'</span> ':''}<b>${fmt(pr(i))}</b> ${CUR()}${d>0?'<span class="off">-'+d+'%</span>':''}</div><ul>${x.feats.map(f=>`<li>${esc(f)}</li>`).join('')}</ul><button class="btn${k?' ghost':''}" data-add="${i.id}"${na?' disabled':''}>${na?t('غير متوفرة','Unavailable'):k?t('إزالة من السلة','Remove from cart'):t('أضف إلى السلة','Add to cart')}</button></article>`}).join('');
+const p=$('#promo'),ct=L==='en'?S.pe:S.pa;let pt='';if(S.open===false)pt=t('المتجر مغلق مؤقتاً ولا نستقبل طلبات حالياً','The store is temporarily closed and not accepting orders');else if(ct)pt=ct;else if(S.gd>0)pt=t('عرض خاص: خصم '+S.gd+'% على جميع الباقات','Special offer: '+S.gd+'% off all plans');p.hidden=!pt;p.textContent=pt;drawWorks()}
+function drawWorks(){const W=(S.works||[]).filter(w=>w.st!=='hide');$('#g-works').innerHTML=W.length?W.map(w=>{const e=L==='en'&&w.en||{},x={name:e.name||w.name,desc:e.desc||w.desc,tag:e.tag||w.tag},im=w.img&&w.img.startsWith('/_blob/'),vd=w.vid&&w.vid.startsWith('/_blob/'),ok=/^https:\/\//.test(w.url||'');return`<article class="card plan">${vd?'<video class="pvid" src="'+esc(w.vid)+'" muted loop playsinline preload="metadata" aria-label="'+esc(x.name)+'"></video>':im?'<img class="pimg" loading="lazy" alt="'+esc(x.name)+'" src="'+esc(w.img)+'">':''}${x.tag?'<span class="off" style="margin:0;align-self:flex-start">'+esc(x.tag)+'</span>':''}<h3>${esc(x.name)}</h3><p class="m">${esc(x.desc)}</p>${ok?'<a class="btn ghost" target="_blank" rel="noopener noreferrer" href="'+esc(w.url)+'">'+t('عرض المشروع','View project')+'</a>':''}</article>`}).join(''):'<p class="m">'+t('نماذج أعمالنا قادمة قريباً.','Our work samples are coming soon.')+'</p>';if(document.body.dataset.view==='works')playWorks()}
+function playWorks(){const V=document.querySelectorAll('.pvid'),r=matchMedia('(prefers-reduced-motion: reduce)').matches;V.forEach(v=>{v.muted=true;if(r)v.controls=true;else v.play().catch(()=>{})})}
+let oid=newId();
+function newId(){return'A'+Math.random().toString(36).slice(2,7).toUpperCase()}
+function drawCart(){const A=S.items.filter(i=>cart.has(i.id)&&i.st==='on'),r2=n=>Math.round(n*100)/100,s=r2(A.reduce((a,i)=>a+pr(i),0)),fl=r2(A.reduce((a,i)=>a+Number(i.price),0));
+const nv=($('#on').value||'').trim(),em=($('#oe').value||'').trim(),ok=A.length>0&&!!nv&&/^\S+@\S+\.\S+$/.test(em)&&S.open!==false;
+$('#cnt').textContent=A.length;$('#tot').textContent=fmt(s)+' '+CUR();
+$('#cartList').innerHTML=A.length?A.map(i=>`<div class="line"><span>${esc(nm(i))}<br><small class="m">${fmt(pr(i))} ${CUR()}</small></span><button class="btn ghost" data-add="${i.id}">${t('حذف','Remove')}</button></div>`).join(''):'<p class="m">'+t('السلة فارغة. تصفح المتجر وأضف ما يناسبك.','Your cart is empty. Browse the store and add what suits you.')+'</p>';
+$('#hint').textContent=S.open===false?t('المتجر مغلق مؤقتاً.','The store is temporarily closed.'):A.length&&!ok?t('أدخل اسمك وبريدك الإلكتروني لتفعيل التأكيد.','Enter your name and email to enable confirmation.'):'';
+const b=$('#send');b.style.pointerEvents=ok?'':'none';b.style.opacity=ok?1:.5;
+b.href=ok?wa(t('السلام عليكم، طلب جديد من موقع Agentia\nرقم الطلب: ','Hello, new order from the Agentia website\nOrder ID: ')+oid+'\n'+t('الاسم: ','Name: ')+nv+'\n'+t('الإيميل: ','Email: ')+em+'\n'+t('الطلب:','Order:')+'\n'+A.map(i=>'- '+nm(i)+' ('+fmt(i.price)+' → '+fmt(pr(i))+' '+CUR()+')').join('\n')+'\n'+t('السعر الكامل: ','Full price: ')+fmt(fl)+' '+CUR()+'\n'+t('بعد الخصم: ','After discount: ')+fmt(s)+' '+CUR()):'#'}
+function route(){const v=location.hash==='#store'?'store':location.hash==='#works'?'works':'home';document.body.dataset.view=v;const e=document.getElementById(location.hash.slice(1));if(e&&v==='home')e.scrollIntoView();if(v!=='home')scrollTo(0,0);v==='works'?playWorks():document.querySelectorAll('.pvid').forEach(x=>x.pause())}
+function contact(){$('#cs').href=wa(t('السلام عليكم، أنا ','Hello, I am ')+($('#cn').value||'')+'\n'+($('#cm').value||t('أرغب بالاستفسار عن خدماتكم.',"I'd like to ask about your services.")))}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');
+if(a&&!a.disabled){const id=a.dataset.add;cart.has(id)?cart.delete(id):cart.add(id);store();drawCart()}
+if(e.target.closest('[data-close]')||e.target.classList.contains('panel'))document.querySelectorAll('.panel').forEach(p=>p.classList.remove('open'))});
+$('#cartBtn').onclick=()=>$('#cartP').classList.add('open');
+const NV=document.querySelector('nav'),MB=$('#menuBtn'),closeNav=()=>{NV.classList.remove('open');MB.setAttribute('aria-expanded','false')};
+MB.onclick=e=>{e.stopPropagation();MB.setAttribute('aria-expanded',NV.classList.toggle('open'))};
+NV.addEventListener('click',e=>{if(e.target.closest('a'))closeNav()});
+document.addEventListener('click',e=>{if(!e.target.closest('nav'))closeNav()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeNav()});
+$('#langBtn').onclick=()=>setLang(L==='en'?'ar':'en');
+$('#cn').oninput=$('#cm').oninput=contact;
+$('#on').oninput=$('#oe').oninput=drawCart;
+$('#send').addEventListener('click',()=>{setTimeout(()=>{if($('#send').style.pointerEvents!=='none'&&cart.size===0)return;oid=newId();cart.clear();store();drawCart()},500)});
+addEventListener('hashchange',route);
+let sv='ar';try{sv=localStorage.getItem('agentia-lang')||'ar'}catch(e){}
+setLang(sv==='en'?'en':'ar');route();
+(async()=>{try{const u=window.claude&&await claude.use('user');if(!(u&&await u.canEdit()))return;
+const b=$('#adminBtn'),AL=$('#adminList'),ST={on:'متاح',off:'غير متاح',hide:'مخفي'},TB={products:'المنتجات',works:'الأعمال',discounts:'التخفيضات',general:'عام',logs:'اللوقات'},val=v=>esc(v==null?'':v),num=s=>Number(String(s||'').replace(/,/g,''))||0,CU=' ر.ع';
+let dr=[],wd=[],gdv=0,gen={},nid='',tab='products',ls='pending',orders=[],oc=null,paste='',opn=new Set();
+b.hidden=false;
+const row=(i,o)=>{const e=i.en||{};return`<details class="ad" data-id="${i.id}"${o?' open':''}><summary>${esc(i.name)} — ${ST[i.st]}</summary><div class="af">
+<label>الحالة<select data-k="st">${Object.keys(ST).map(k=>`<option value="${k}"${i.st===k?' selected':''}>${k==='off'?'غير متاح (يظهر ولا يُطلب)':ST[k]}</option>`).join('')}</select></label>
+<label>القسم<select data-k="cat"><option value="ecom"${i.cat==='ecom'?' selected':''}>متجر إلكتروني</option><option value="web"${i.cat==='web'?' selected':''}>موقع عام</option></select></label>
+<label class="full">السعر الأصلي (ر.ع)<input type="number" min="0" step="any" data-k="price" value="${val(i.price)}"></label>
+<label>العنوان (عربي)<input data-k="name" value="${val(i.name)}"></label>
+<label>Title (English)<input dir="ltr" data-k="en.name" value="${val(e.name)}"></label>
+<label>الوصف (عربي)<textarea rows="3" data-k="desc">${val(i.desc)}</textarea></label>
+<label>Description (English)<textarea dir="ltr" rows="3" data-k="en.desc">${val(e.desc)}</textarea></label>
+<label>الخصائص (سطر لكل خاصية)<textarea rows="6" data-k="feats">${val((i.feats||[]).join('\n'))}</textarea></label>
+<label>Features (English, one per line)<textarea dir="ltr" rows="6" data-k="en.feats">${val((e.feats||[]).join('\n'))}</textarea></label>
+<label class="ck full"><input type="checkbox" data-k="pop"${i.pop?' checked':''}> وسم «الأكثر طلباً»</label>
+<div class="ir full">${i.img?`<img class="pv" src="${val(i.img)}" alt="">`:''}<input type="file" accept="image/*" data-up aria-label="رفع صورة"><button class="btn ghost" data-rm${i.img?'':' hidden'}>إزالة الصورة</button></div>
+<button class="btn ghost full" data-del>حذف</button></div></details>`};
+const vP=()=>`<button class="btn" data-addplan style="margin-bottom:12px">＋ إضافة منتج أو خدمة</button>`+dr.map(i=>row(i,opn.has(i.id)||i.id===nid)).join('');
+const vD=()=>`<label class="gd">تخفيض عام على كل الباقات %<input type="number" min="0" max="95" id="gd" value="${val(gdv)}"></label><p class="m">التخفيض الخاص بباقة معينة يتجاوز التخفيض العام. اتركه 0 لاستخدام التخفيض العام.</p>`+dr.map(i=>`<div class="line" data-id="${i.id}"><span>${esc(i.name)}<br><small class="m">${fmt(i.price)}${CU}</small></span><input type="number" min="0" max="95" data-dk style="width:90px" value="${val(i.disc)}" aria-label="تخفيض ${val(i.name)}"></div>`).join('');
+const vG=()=>`<label class="ck" style="display:flex;gap:8px;align-items:center;margin-bottom:12px"><input type="checkbox" data-g="open"${gen.open!==false?' checked':''} style="width:20px;height:20px"> استقبال الطلبات مفتوح</label><label class="gd">نص شريط العرض (عربي). اتركه فارغاً للنص التلقائي<input data-g="pa" value="${val(gen.pa)}"></label><label class="gd">Banner text (English)<input dir="ltr" data-g="pe" value="${val(gen.pe)}"></label>`;
+const card=o=>{const d=o.at?new Date(o.at).toLocaleString('ar-OM'):'';return`<div class="oc" data-oid="${val(o.id)}"><div><b>#${val(o.id)}</b> · ${esc(d)}</div><div>${val(o.name)} · <span dir="ltr">${val(o.email)}</span></div><ul>${(o.items||[]).map(x=>`<li>${val(x.name)} — ${fmt(x.full)} ← ${fmt(x.final)}${CU}</li>`).join('')}</ul><div class="pr"><span>السعر الكامل: ${fmt(o.full)}${CU}</span><span>بعد الخصم: ${fmt(o.final)}${CU}</span></div><div class="ac">${o.status==='pending'?'<button class="btn" data-os="paid">تم الدفع</button><button class="btn ghost" data-os="cancelled">لم يتم الدفع</button>':'<button class="btn ghost" data-os="pending">إرجاع للمراجعة</button>'}</div></div>`};
+const vL=()=>{if(!oc)return'<p class="m">سجل الطلبات غير متاح لحسابك.</p>';
+const by=s=>orders.filter(o=>o.status===s).sort((a,c)=>String(c.at).localeCompare(String(a.at))),g={pending:by('pending'),paid:by('paid'),cancelled:by('cancelled')},LB={pending:'قيد المراجعة',paid:'عمليات البيع',cancelled:'الطلبات الملغاة'};
+return`<div class="seg">${Object.keys(LB).map(k=>`<button data-ls="${k}"${ls===k?' class="on"':''}>${LB[k]} (${g[k].length})</button>`).join('')}</div>`
++(ls==='pending'?`<label class="gd">الصق رسالة الطلب القادمة من واتساب<textarea rows="5" data-paste>${val(paste)}</textarea></label><button class="btn" data-addorder style="margin-bottom:12px">تسجيل الطلب</button>`:'')
++(ls==='paid'?`<p class="m">إجمالي المبيعات: <b>${fmt(g.paid.reduce((a,o)=>a+num(o.final),0))}${CU}</b></p>`:'')
++(g[ls].length?g[ls].map(card).join(''):'<p class="m">لا توجد طلبات هنا.</p>')};
+const vW=()=>`<button class="btn" data-addwork style="margin-bottom:12px">＋ إضافة عمل</button><p class="m">أضف فقط مشاريع نفّذتها فعلاً، أو نماذج مكتوب عليها «نموذج تجريبي».</p>`+wd.map(w=>{const e=w.en||{};return`<details class="ad" data-id="${w.id}" data-wid="${w.id}"${opn.has(w.id)||w.id===nid?' open':''}><summary>${esc(w.name)} — ${w.st==='hide'?'مخفي':'ظاهر'}</summary><div class="af">
+<label>الحالة<select data-k="st"><option value="on"${w.st!=='hide'?' selected':''}>ظاهر</option><option value="hide"${w.st==='hide'?' selected':''}>مخفي</option></select></label>
+<label>رابط المشروع (اختياري، https)<input dir="ltr" data-k="url" value="${val(w.url)}"></label>
+<label>العنوان (عربي)<input data-k="name" value="${val(w.name)}"></label>
+<label>Title (English)<input dir="ltr" data-k="en.name" value="${val(e.name)}"></label>
+<label>الوسم (مثل: متجر، نموذج تجريبي)<input data-k="tag" value="${val(w.tag)}"></label>
+<label>Tag (English)<input dir="ltr" data-k="en.tag" value="${val(e.tag)}"></label>
+<label>الوصف (عربي)<textarea rows="3" data-k="desc">${val(w.desc)}</textarea></label>
+<label>Description (English)<textarea dir="ltr" rows="3" data-k="en.desc">${val(e.desc)}</textarea></label>
+<div class="ir full">${w.vid?`<video class="pv" src="${val(w.vid)}" muted playsinline preload="metadata"></video>`:''}<label style="display:grid;gap:4px">فيديو العمل (MP4 أو WebM، حتى ٢٠ ميجابايت)<input type="file" accept="video/mp4,video/webm" data-upv aria-label="رفع فيديو"></label><button class="btn ghost" data-rmv${w.vid?'':' hidden'}>إزالة الفيديو</button></div>
+<button class="btn ghost full" data-del>حذف</button></div></details>`}).join('');
+const render=()=>{opn=new Set([...AL.querySelectorAll('details[open]')].map(d=>d.dataset.id));
+$('#acur').textContent=TB[tab];document.querySelectorAll('#anav [data-tab]').forEach(x=>x.classList.toggle('on',x.dataset.tab===tab));
+$('#aact').hidden=tab==='logs';AL.innerHTML={products:vP,works:vW,discounts:vD,general:vG,logs:vL}[tab]()};
+const parse=x=>{const g=r=>{const m=x.match(r);return m?m[1].trim():''},
+id=g(/^\s*(?:رقم الطلب|Order ID)\s*[:：]\s*([A-Za-z0-9_-]+)/m),nv=g(/^\s*(?:الاسم|Name)\s*[:：]\s*(.+)$/m),em=g(/^\s*(?:الإيميل|Email)\s*[:：]\s*(\S+@\S+)/m),
+items=[...x.matchAll(/^\s*-\s*(.+?)\s*\(\s*([\d.,]+)\s*→\s*([\d.,]+)/gm)].map(m=>({name:m[1],full:num(m[2]),final:num(m[3])}));
+if(!id||!em||!items.length)return null;
+return{id,name:nv,email:em,items,full:num(g(/(?:السعر الكامل|Full price)\s*[:：]\s*([\d.,]+)/))||items.reduce((a,i)=>a+i.full,0),final:num(g(/(?:بعد الخصم|After discount)\s*[:：]\s*([\d.,]+)/))||items.reduce((a,i)=>a+i.final,0),status:'pending',at:new Date().toISOString()}};
+const gi=el=>{const w=el.closest('[data-wid]');return w?wd.find(x=>x.id===w.dataset.wid):dr.find(x=>x.id===el.closest('[data-id]').dataset.id)},msg=x=>{$('#amsg').textContent=x};
+AL.addEventListener('input',e=>{const el=e.target;
+if(el.id==='gd'){gdv=Math.min(95,Math.max(0,Number(el.value)||0));return}
+if(el.dataset.dk!==undefined){gi(el).disc=Math.min(95,Math.max(0,Number(el.value)||0));return}
+if(el.dataset.g){gen[el.dataset.g]=el.type==='checkbox'?el.checked:el.value;return}
+if(el.dataset.paste!==undefined){paste=el.value;return}
+const k=el.dataset.k;if(!k)return;const i=gi(el);let v=el.type==='checkbox'?el.checked:el.value;
+if(/feats$/.test(k))v=v.split('\n').map(s=>s.trim()).filter(Boolean);if(k==='price')v=Math.max(0,Number(v)||0);
+if(k.startsWith('en.')){i.en=i.en||{};i.en[k.slice(3)]=v}else i[k]=v});
+AL.addEventListener('change',async e=>{const el=e.target,v=el.matches('[data-upv]');if(!(v||el.matches('[data-up]'))||!el.files[0])return;const i=gi(el),f=el.files[0],nv=v?'الفيديو':'الصورة';
+if(f.size>20*1048576){msg('حجم الملف أكبر من ٢٠ ميجابايت. اضغطه أو قصّره ثم أعد الرفع.');return}
+try{const as=await claude.use('assets');if(!as){msg('رفع الملفات غير متاح لك.');return}msg('جاري رفع '+nv+'...');const r=await as.upload(f);if(v)i.vid=r.url;else i.img=r.url;msg('تم رفع '+nv+'، لا تنسَ الحفظ.');render()}catch(x){msg('تعذّر رفع '+nv+'.')}});
+AL.addEventListener('click',async e=>{const el=e.target.closest('button');if(!el)return;const d=el.dataset;
+if(d.addplan!==undefined){nid='p'+Date.now().toString(36);dr.push({id:nid,cat:'web',st:'hide',pop:false,name:'باقة جديدة',desc:'',feats:[],price:0,disc:0,img:'',en:{name:'New plan',desc:'',feats:[]}});render();nid='';return}
+if(d.addwork!==undefined){nid='wk'+Date.now().toString(36);wd.push({id:nid,st:'hide',name:'عمل جديد',tag:'',desc:'',url:'',img:'',en:{name:'New work',tag:'',desc:''}});render();nid='';return}
+if(d.rmv!==undefined){gi(el).vid='';render();return}
+if(d.rm!==undefined){gi(el).img='';render();return}
+if(d.del!==undefined){if(d.armed){const i=gi(el);if(wd.includes(i))wd=wd.filter(x=>x!==i);else dr=dr.filter(x=>x!==i);render()}else{el.dataset.armed=1;el.textContent='اضغط مرة ثانية للتأكيد'}return}
+if(d.ls){ls=d.ls;render();return}
+try{if(d.addorder!==undefined){const o=parse(paste);if(!o){msg('ما قدرت أقرأ الرسالة. انسخ رسالة الطلب كاملة من واتساب.');return}
+if(orders.some(x=>x.id===o.id)){msg('هذا الطلب مسجل مسبقاً.');return}await oc.doc(o.id).set(o);paste='';msg('تم تسجيل الطلب.');render()}
+if(d.os){const id=el.closest('[data-oid]').dataset.oid;await oc.doc(id).update({status:d.os,updatedAt:new Date().toISOString()})}}catch(x){msg('تعذّر تنفيذ العملية.')}});
+$('#amB').onclick=e=>{e.stopPropagation();$('#amB').setAttribute('aria-expanded',$('#anav').classList.toggle('open'))};
+$('#anav').addEventListener('click',e=>{const x=e.target.closest('[data-tab]');if(!x)return;tab=x.dataset.tab;$('#anav').classList.remove('open');render()});
+document.addEventListener('click',e=>{if(!e.target.closest('.anavw'))$('#anav').classList.remove('open')});
+b.onclick=()=>{dr=JSON.parse(JSON.stringify(S.items));wd=JSON.parse(JSON.stringify(S.works||[]));gdv=S.gd||0;gen={open:S.open,pa:S.pa||'',pe:S.pe||''};tab='products';msg('');render();$('#adminP').classList.add('open')};
+$('#saveBtn').onclick=async()=>{const prev=L;try{const a=await claude.use('artifact');if(!a){msg('النشر غير متاح حالياً.');return}
+S.items=dr.map(i=>{delete i.on;return i});S.works=wd;S.gd=gdv;S.open=gen.open!==false;S.pa=gen.pa||'';S.pe=gen.pe||'';
+setLang('ar');const d=document.documentElement.cloneNode(true);d.querySelectorAll('.dyn').forEach(x=>x.innerHTML='');d.querySelectorAll('.open').forEach(x=>x.classList.remove('open'));
+d.querySelector('#adminBtn').hidden=true;d.querySelector('body').removeAttribute('data-view');
+d.querySelector('#state').textContent=JSON.stringify(S).replace(/</g,'\\u003c');
+msg('جاري النشر...');await a.publish('<!doctype html>'+d.outerHTML)}catch(err){setLang(prev);msg('تعذّر الحفظ، حاول مرة أخرى.')}};
+try{const dbc=await claude.use('db');if(dbc){oc=dbc.collection('orders');oc.onSnapshot(s=>{orders=s.docs.map(d=>({...d.data(),id:d.id}));if(tab==='logs'&&$('#adminP').classList.contains('open'))render()},()=>{})}}catch(e){}
+}catch(e){}})();
+</script>
+
+
+</body></html>
